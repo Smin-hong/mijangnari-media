@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-19_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "나리가 휴대폰의 앤트로픽 첫 거래 가격을 보고 놀란다. 11월 19일 첫 거래는 111.50달러로 공모가 83달러를 웃돌았다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "나리가 안경을 고쳐 쓰고 노트북에서 마감 시세를 확인한다. 11월 19일 나스닥 종합지수는 2.25% 내렸다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "출력물과 노트북 화면을 번갈아 보는 나리. 헌터브룩이 보고서를 낸 날 AMD 주가는 7.7% 하락했다. AMD는 보고서에 반박했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "나리가 수첩을 펼치고 연필을 잡는다. 앤트로픽 종가 97.17달러는 공모가보다 높고 첫 거래가보다 낮았다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 19일 미장 아침노트. S&P 500은 2.02%, 나스닥 종합은 2.25%, 다우는 2.19% 내렸다. 앤트로픽의 상장 첫날 가격과 반도체주 하락을 정리했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침 미국장 마감 소식을 전한다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-19_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
