@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-25_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "빈 머그잔 옆에 티백을 두고 휴대폰을 보는 나리. 장 초반 하락하던 AI주는 장중 낙폭을 줄였다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "휴대폰을 든 나리가 빈 잔에 티백을 넣는다. 다우는 0.33% 올랐고 나스닥은 0.62% 내렸다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "주전자를 옆에 두고 노트북으로 미국 물가 발표를 읽는 나리. 10월 PCE 물가는 1년 전보다 3.8% 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "미국 관세안을 읽던 나리가 빈 머그잔에서 마른 티백을 들어 올린다. 한국이 포함된 14개 경제권이 추가 관세 제안 대상이었다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 25일 미국장 아침노트. AI주가 장중 낙폭을 줄였고, 나스닥과 S&P 500은 하락 마감했다. 다우는 상승했다. 10월 물가와 미국의 관세 제안을 정리했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침 미국장 마감 소식을 전한다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-25_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
