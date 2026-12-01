@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-27_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "11월 27일 미국장. 반쯤 깐 귤 옆에서 휴대폰을 보던 나리가 안도한다. 단축장에서는 AI 반도체주가 반등했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "노트북에 몸을 기울인 나리가 여러 종목의 움직임을 살핀다. 나스닥 종합지수는 2.31% 올랐고, 나스닥시장에서는 오른 종목이 내린 종목보다 많았다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "펼친 가계부에 손가락을 얹은 나리. 기업들이 AI에 투자한 돈을 이익으로 회수하려면 얼마나 걸릴지 생각한다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "나리가 휴대폰을 뒤집어 놓고 반쯤 깐 귤을 다시 든다. 추수감사절 다음 날 미국장은 뉴욕시간 오후 1시에 마감했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 27일 미국장 아침노트. 반도체주가 반등하면서 나스닥은 2.31%, S&P 500은 1.60%, 다우는 1.18% 올랐다. 기업의 AI 투자비와 차입 부담도 함께 정리했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침, 미국장 마감 소식을 전한다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-27_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
