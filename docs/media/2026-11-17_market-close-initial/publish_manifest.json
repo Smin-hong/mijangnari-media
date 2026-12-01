@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-17_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "나리가 휴대폰으로 은행주 하락을 확인한다. 11월 17일 미국 정규장은 엔비디아 실적 발표를 앞두고 약세였다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "노트북의 지수 하락 폭을 비교하는 나리. 다우는 1.64% 내려 세 지수 중 가장 많이 하락했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "장 마감 뒤 엔비디아 실적을 들여다보는 나리. 분기 매출은 1,158억 달러였다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "잠자리에 앉은 나리가 안경을 고쳐 쓰고 휴대폰을 본다. 엔비디아는 실적 발표 뒤 시간외 거래에서 반등했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 17일 미장 아침노트. 다우 1.64%, S&P 500 1.03%, 나스닥 종합 0.74% 하락. 엔비디아의 정규장 하락과 실적 발표 뒤 시간외 반등을 정리했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침 미국장 마감 소식을 전한다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-17_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
