@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-13_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "미국 10월 생산자물가가 전월보다 0.3% 올랐다는 발표를 읽고 안도하는 나리."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "11월 13일 AMD 주가가 8.8% 하락한 것을 확인한 나리가 휴대폰을 들여다본다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "S&P 500은 하락했지만 오른 종목이 더 많다는 사실에 나리가 놀란다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "다우가 소폭 오른 것만 보고 가족에게 장이 좋았다고 말하려던 나리가 멈칫한다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 13일 미장 아침노트. AI 반도체주가 하락했다. S&P 500은 0.40%, 나스닥은 0.91% 내렸고 다우는 0.10% 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미국장 마감 소식을 전하는 미장나리 계정 팔로우 안내."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-13_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
