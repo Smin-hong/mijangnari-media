@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-18_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "식빵을 든 나리가 휴대폰을 보며 웃는다. 분기 매출이 전년 동기의 두 배를 넘은 엔비디아는 11월 18일 미국장 초반 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "나리가 노트북으로 연준의 10월 회의 의사록을 읽는다. 위원들은 추가 금리 인상 가능성을 논의했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "마감 시세를 다시 보는 나리. 나스닥 종합지수는 올랐고 엔비디아는 장 초반 상승분을 반납하고 하락 마감했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "졸린 나리가 침대에 앉아 휴대폰 알람을 맞춘다. 앤트로픽의 나스닥 첫 거래는 11월 19일로 예정돼 있었다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 18일 미장 아침노트. 나스닥 종합은 0.42% 올랐고 S&P 500과 다우는 각각 0.23%, 1.11% 내렸다. 엔비디아의 주가 반전과 연준 의사록을 정리했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침 미국장 마감 소식을 전한다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-18_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
