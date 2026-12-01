@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-24_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "귤을 까다가 멈춘 나리. 11월 24일 필라델피아 반도체지수는 7.88% 내렸다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "휴대폰을 넘겨 보는 나리. 반도체주가 내린 날 다우는 5만 선을 회복했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "노트북으로 델의 장 마감 뒤 실적 발표를 읽는 나리. 델이 분기 AI 서버 매출을 공개했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "입가에 든 귤껍질을 보고 멈칫한 나리. 델은 연간 AI 서버 매출 전망을 높였다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 24일 미국장 아침노트. 다우는 0.85% 올랐고 나스닥은 1.48%, S&P 500은 0.50% 내렸다. 델의 장 마감 뒤 AI 서버 실적과 전망을 정리했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침 미국장 마감 소식을 전한다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-24_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
