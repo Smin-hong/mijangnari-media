@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-11-12_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "휴대폰을 읽던 나리가 안경을 밀어 올린다. 엔비디아는 젠슨 황의 사임과 임시 대표 선임을 발표했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "나리가 노트북 가까이 다가선다. 엔비디아는 4.3% 하락 마감했지만 일부 경쟁 반도체주는 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "나리가 머그잔을 내려놓고 에너지주 시세를 확인한다. 미국 지수가 하락한 이날 유가와 에너지주는 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "나리가 다시 안경을 쓴다. 네비우스는 매출 급증을 발표했지만 데이터센터 지연 우려 속에 주가가 16.8% 내렸다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "11월 12일 미국장 아침노트. 세 지수가 모두 하락했고 엔비디아와 네비우스가 약세를 보인 가운데 에너지주는 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 팔로우 안내. 매 거래일 아침 나리와 함께 어젯밤 미장을 돌아본다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-11-12_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
