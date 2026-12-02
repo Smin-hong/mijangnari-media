@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-12-01_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "12월 1일 나스닥 종합지수가 1.31% 올랐다. 커피를 내려놓은 나리가 잠이 덜 깬 눈을 비비고 노트북 화면을 다시 본다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "엔비디아가 정규장에서 2.70% 올랐다. 나리는 자신이 보유한 반도체주가 궁금해 휴대폰에서 시세를 찾는다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "유가와 미국 국채 금리도 올랐다. 태블릿에서 유가를 확인한 나리가 반도체주만 들여다보고 있었다며 눈을 크게 뜬다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "유가를 찾아보던 나리가 뒤늦게 커피를 한 모금 마신다. 커피가 식었다는 걸 알아차리고 머그잔을 든 채 전자레인지 쪽으로 돌아선다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "12월 1일 미장 아침노트. 나스닥 1.31%, S&P 500 0.81%, 다우 0.22% 상승. 엔비디아가 지수 상승을 이끌었고 브렌트유와 미국 국채 금리도 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "미장나리 계정 @mijangnari 팔로우 안내. 매 거래일 아침 나리와 함께 미국장 마감 소식을 살펴볼 수 있다."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-01_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
