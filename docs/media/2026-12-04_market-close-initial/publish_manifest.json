@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-12-04_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "양말을 개던 나리가 휴대폰을 보고 눈을 크게 뜬다. S&P 500에서는 오른 종목이 더 많았지만 나리가 보던 반도체주는 크게 내렸다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "무릎에 양말을 걸친 나리가 휴대폰을 들여다본다. 고용 발표 뒤 미국 국채금리가 내려갔고 엔비디아 주가도 큰 폭으로 하락했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "나리가 휴대폰을 가까이 들고 기사를 읽는다. 장중에 엔비디아의 분기보고서 제출이 늦어질 수 있다는 보도가 나왔다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "엔비디아의 지연 신고가 미국 동부시간 오후 4시 45분 접수됐다는 소식을 확인한 나리가 서로 다른 색의 양말을 들고 멋쩍게 웃는다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "12월 4일 미장 아침노트. 엔비디아는 7.93%, S&P 500은 1.47% 내렸다. S&P 500에서는 하락한 종목보다 상승한 종목이 많았다. 미국의 11월 비농업 일자리는 전달보다 6천 개 줄었다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "매 거래일 아침 미국장 마감 소식을 전하는 미장나리 계정 @mijangnari 팔로우 안내."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-04_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
