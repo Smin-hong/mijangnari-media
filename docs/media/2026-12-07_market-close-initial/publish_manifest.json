@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-12-07_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "나리가 아침 식탁에서 우유갑을 열다 말고 휴대폰을 본다. 12월 7일 테슬라는 정규장에서 10.36% 하락했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "우유갑을 내려놓은 나리가 휴대폰을 들여다본다. 테슬라와 스페이스X는 기업가치 등 합병 조건에 이견을 좁히지 못했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "시리얼 그릇 위에 숟가락을 든 나리가 미간을 찌푸린다. 엔비디아는 앞선 금요일 장이 끝난 뒤 분기보고서 제출 지연을 신고했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "나리가 휴대폰을 뒤집고 불어 버린 시리얼을 보며 멋쩍게 웃는다. 이날 S&P 500을 가장 많이 끌어내린 종목은 엔비디아였다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "12월 7일 미장 아침노트. 테슬라 10.36%, 엔비디아 5.72% 하락. 나스닥 종합지수는 1.49% 내렸고, S&P 500과 다우지수도 하락했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "매 거래일 아침 미국장 마감 소식을 전하는 미장나리 계정 @mijangnari 팔로우 안내."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-07_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
