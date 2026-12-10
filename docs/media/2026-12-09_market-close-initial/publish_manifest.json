@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-12-09_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "식탁에서 귤을 까던 나리가 연준의 금리 인상 소식에 휴대폰을 본다. 미국 기준금리가 0.25%포인트 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "휴대폰을 가까이 든 나리가 눈살을 찌푸린다. S&P 500은 장중 한때 전날보다 1.4% 하락했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "나리가 종가를 다시 보고 눈썹을 들어 올린다. S&P 500은 전날보다 0.99포인트 오른 7,258.07에 마감했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "장 마감 뒤 브로드컴 실적까지 확인한 나리가 이제야 까 둔 귤 한 조각을 집어 든다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "12월 9일 미국장 아침노트. 연준이 금리를 올린 날 S&P 500은 장중 낙폭을 만회했다. 브로드컴은 장 마감 뒤 실적을 발표했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "매 거래일 아침 미국장 마감 소식을 전하는 미장나리 계정의 팔로우 안내."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-09_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
