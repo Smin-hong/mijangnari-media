@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-12-08_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "현관에서 운동화를 신던 나리가 휴대폰을 본다. 12월 8일 나스닥 종합지수는 0.84% 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "나리가 휴대폰을 가까이 들고 눈썹을 치켜올린다. 마이크로소프트는 3.99% 오른 476.88달러에 마감했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "다른 쪽 운동화로 손을 뻗던 나리가 엔비디아 시세를 보고 멈춘다. 엔비디아는 0.77% 내린 129.86달러에 마감했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "나스닥 반등과 엔비디아 하락을 살펴본 나리가 휴대폰을 벤치에 놓는다. 한쪽 발에만 운동화를 신은 걸 보고 멋쩍게 웃는다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "12월 8일 미장 아침노트. 마이크로소프트는 3.99% 올랐고 엔비디아는 0.77% 내렸다. 미국 3대 지수는 모두 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "매 거래일 아침 미국장 마감 소식을 전하는 미장나리 계정 @mijangnari 팔로우 안내."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-08_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
