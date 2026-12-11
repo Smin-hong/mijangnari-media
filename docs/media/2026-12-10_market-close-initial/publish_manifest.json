@@ -1,0 +1,42 @@
+{
+  "publication_key": "2026-12-10_market-close-initial",
+  "account_handle": "@mijangnari",
+  "feed": {
+    "caption_file": "FINAL_feed_caption.txt",
+    "items": [
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_feed_01.jpg",
+        "alt_text": "벤치에 앉아 양말을 집던 나리가 휴대폰을 보고 눈을 크게 뜬다. 12월 10일 S&P 500 종목의 약 95%가 하락했다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_feed_02.jpg",
+        "alt_text": "파란 줄무늬 양말 한 짝을 반쯤 신은 나리가 물가 뉴스를 다시 본다. 11월 미국 소비자물가는 전달보다 0.1% 내렸고 1년 전보다 3.7% 높았다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_feed_03.jpg",
+        "alt_text": "분홍 양말을 집은 나리가 엔스케일의 데이터센터 공사 일시 중단 소식에 미간을 찌푸린다. 데이터센터 장비주도 함께 내렸다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_feed_04.jpg",
+        "alt_text": "브로드컴 주가 상승을 확인한 나리가 휴대폰을 내리고 파란 양말과 분홍 양말을 하나씩 신은 발을 내려다본다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_feed_05.jpg",
+        "alt_text": "12월 10일 미국장 아침노트. S&P 500은 2.91%, 나스닥 종합지수는 3.03%, 다우지수는 3.13% 하락했다. 브로드컴은 실적 발표 이튿날 1.86% 올랐다."
+      },
+      {
+        "image_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_feed_06.jpg",
+        "alt_text": "매 거래일 아침 미국장 마감 소식을 전하는 미장나리 계정의 팔로우 안내."
+      }
+    ]
+  },
+  "reel": {
+    "video_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_reel.mp4",
+    "cover_url": "https://smin-hong.github.io/mijangnari-media/media/2026-12-10_market-close-initial/FINAL_reel_cover.jpg",
+    "caption_file": "FINAL_reel_caption.txt",
+    "share_to_feed": true
+  },
+  "story": {
+    "mode": "native_feed_share"
+  }
+}
